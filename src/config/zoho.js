@@ -1,0 +1,22 @@
+const axios = require("axios");
+
+async function getAccessToken() {
+    const response = await axios.post(
+        "https://accounts.zoho.in/oauth/v2/token",
+        null,
+        {
+            params: {
+                refresh_token: process.env.REFRESH_TOKEN,
+                client_id: process.env.CLIENT_ID,
+                client_secret: process.env.CLIENT_SECRET,
+                grant_type: "refresh_token"
+            }
+        }
+    );
+
+    return response.data.access_token;
+}
+
+module.exports = {
+    getAccessToken
+};

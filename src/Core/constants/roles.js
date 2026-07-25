@@ -1,0 +1,21 @@
+module.exports = {
+
+    SUPER_ADMIN: "SUPER_ADMIN",
+
+    ADMIN: "ADMIN",
+
+    MANAGER: "MANAGER",
+
+    MAKER: "MAKER",
+
+    CHECKER: "CHECKER",
+
+    APPROVER: "APPROVER",
+
+    SALES: "SALES",
+
+    ACCOUNTS: "ACCOUNTS",
+
+    DELIVERY: "DELIVERY"
+
+};
